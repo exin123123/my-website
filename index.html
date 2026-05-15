@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本干细胞再生医疗 - 逆转衰老 重启生命</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-icon">🧬</span>
+                <span class="logo-text">日本干细胞<span class="highlight">再生医疗</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#clinics">合作诊所</a>
+                <a href="#services">服务项目</a>
+                <a href="#process">治疗流程</a>
+                <a href="#contact" class="nav-cta">立即咨询</a>
+            </div>
+            <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#clinics" onclick="toggleMenu()">合作诊所</a>
+            <a href="#services" onclick="toggleMenu()">服务项目</a>
+            <a href="#process" onclick="toggleMenu()">治疗流程</a>
+            <a href="#contact" onclick="toggleMenu()">立即咨询</a>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">🇯🇵 日本顶级再生医疗机构直营</div>
+            <h1>用干细胞的力量<br><span class="gradient-text">逆转衰老</span>，<span class="gradient-text-gold">重启生命</span></h1>
+            <p class="hero-sub">
+                日本厚生劳动省认证，三大顶级再生医疗诊所联合推荐。<br>
+                采用自体干细胞培养回输技术，从细胞层面修复身体机能，<strong>让你的身体年轻10-20岁</strong>。
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary btn-lg">🔬 免费评估你的抗衰方案</a>
+                <a href="#services" class="btn btn-outline btn-lg">了解治疗项目</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">15,000+</span>
+                    <span class="stat-lbl">成功案例</span>
+                </div>
+                <div class="stat-line"></div>
+                <div class="stat">
+                    <span class="stat-num">3大</span>
+                    <span class="stat-lbl">顶级诊所</span>
+                </div>
+                <div class="stat-line"></div>
+                <div class="stat">
+                    <span class="stat-num">99.7%</span>
+                    <span class="stat-lbl">客户满意度</span>
+                </div>
+                <div class="stat-line"></div>
+                <div class="stat">
+                    <span class="stat-num">20年+</span>
+                    <span class="stat-lbl">临床经验</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 痛点区域 -->
+    <section class="pain-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">你是否正在经历这些困扰？</span>
+                <h2>衰老不是命运，而是可以被<span class="gradient-text">逆转</span>的</h2>
+            </div>
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <span class="pain-icon">😫</span>
+                    <h4>疲劳乏力</h4>
+                    <p>经常感到疲倦，精力大不如前，睡再多也觉得累</p>
+                </div>
+                <div class="pain-card">
+                    <span class="pain-icon">👴</span>
+                    <h4>皮肤松弛</h4>
+                    <p>面部皱纹增多、皮肤下垂，看起来比实际年龄更老</p>
+                </div>
+                <div class="pain-card">
+                    <span class="pain-icon">🦴</span>
+                    <h4>关节疼痛</h4>
+                    <p>膝盖、腰椎等关节退化，运动能力明显下降</p>
+                </div>
+                <div class="pain-card">
+                    <span class="pain-icon">🧠</span>
+                    <h4>记忆力减退</h4>
+                    <p>注意力不集中、记忆力衰退，思维变得迟钝</p>
+                </div>
+                <div class="pain-card">
+                    <span class="pain-icon">💔</span>
+                    <h4>免疫力低下</h4>
+                    <p>容易感冒生病，身体恢复速度变慢，小病不断</p>
+                </div>
+                <div class="pain-card">
+                    <span class="pain-icon">😴</span>
+                    <h4>睡眠障碍</h4>
+                    <p>入睡困难、多梦易醒，睡眠质量严重下降</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA1：联系引导 -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-left">
+                    <h2>还在忍受衰老带来的困扰？<br>让日本顶级医生为你<span class="gradient-text">定制抗衰方案</span></h2>
+                    <p>点击下方按钮添加专属健康顾问，领取</p>
+                    <div class="cta-highlight">日本干细胞抗衰免费评估名额</div>
+                </div>
+                <div class="cta-right">
+                    <a href="https://work.weixin.qq.com/ca/cawcdeb10577209036" target="_blank" class="contact-btn wechat-btn">
+                        <span class="cb-icon">💬</span> 点击此处添加微信
+                    </a>
+                    <a href="https://wa.me/8617575011483" target="_blank" class="contact-btn whatsapp-btn">
+                        <span class="cb-icon">📲</span> 点击添加 WhatsApp
+                    </a>
+                    <a href="https://line.me/ti/p/H6tCtVGGSA" target="_blank" class="contact-btn line-btn">
+                        <span class="cb-icon">🟢</span> 点击添加 LINE
+                    </a>
+                    <p class="cta-limit">⏰ 每月限额30名，先到先得</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合作诊所 -->
+    <section id="clinics" class="clinics-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">合作诊所</span>
+                <h2>日本三大顶级再生医疗机构</h2>
+                <p>均获日本厚生劳动省再生医疗许可，拥有20年以上临床经验</p>
+            </div>
+            <div class="clinics-grid">
+                <div class="clinic-card">
+                    <div class="clinic-tag">🏆 王牌推荐</div>
+                    <h3>NOA 再生医療クリニック</h3>
+                    <p class="clinic-sub">NOA再生医疗诊所</p>
+                    <ul class="clinic-features">
+                        <li>✅ 日本再生医疗学会认证机构</li>
+                        <li>✅ 自体脂肪干细胞培养技术</li>
+                        <li>✅ 独家细胞活性强化专利技术</li>
+                        <li>✅ 15000+成功治疗案例</li>
+                        <li>✅ 中文医疗翻译全程陪同</li>
+                    </ul>
+                    <div class="clinic-specialties">
+                        <span>抗衰回春</span><span>关节再生</span><span>免疫调节</span>
+                    </div>
+                </div>
+                <div class="clinic-card">
+                    <div class="clinic-tag">⭐ 高端定制</div>
+                    <h3>Tokyo Reborn Clinic</h3>
+                    <p class="clinic-sub">东京重生诊所</p>
+                    <ul class="clinic-features">
+                        <li>✅ 东京银座核心地段</li>
+                        <li>✅ 干细胞+外泌体联合疗法</li>
+                        <li>✅ 一对一VIP专属诊疗方案</li>
+                        <li>✅ 日本抗衰医学会理事主诊</li>
+                        <li>✅ 五星级诊疗环境与服务</li>
+                    </ul>
+                    <div class="clinic-specialties">
+                        <span>全身抗衰</span><span>美容再生</span><span>慢病修复</span>
+                    </div>
+                </div>
+                <div class="clinic-card">
+                    <div class="clinic-tag">🔬 技术领先</div>
+                    <h3>元麻布 HILLS MEDICAL CLINIC</h3>
+                    <p class="clinic-sub">元麻布希尔斯医疗诊所</p>
+                    <ul class="clinic-features">
+                        <li>✅ 位于东京六本木高端医疗区</li>
+                        <li>✅ 第三类再生医疗技术许可</li>
+                        <li>✅ NK细胞+干细胞双重疗法</li>
+                        <li>✅ 精密体检+再生医疗一体化</li>
+                        <li>✅ 多国语言医疗团队</li>
+                    </ul>
+                    <div class="clinic-specialties">
+                        <span>免疫疗法</span><span>精密体检</span><span>器官修复</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">核心服务</span>
+                <h2>从细胞层面，全面修复你的身体</h2>
+                <p>多种干细胞治疗方案，针对不同需求定制</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🧬</div>
+                    <h3>自体干细胞回输</h3>
+                    <p>提取自体脂肪中的间充质干细胞，经体外培养扩增后回输体内，全面修复受损器官和组织，实现全身抗衰。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>外泌体疗法</h3>
+                    <p>利用干细胞分泌的外泌体（Exosome），精准传递再生信号，促进细胞间通讯，改善皮肤、免疫及器官功能。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>NK免疫细胞疗法</h3>
+                    <p>培养扩增自体NK细胞（自然杀伤细胞），回输后增强免疫监视能力，有效预防肿瘤和感染性疾病。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🦴</div>
+                    <h3>关节软骨再生</h3>
+                    <p>将培养的干细胞精准注入退化关节，促进软骨再生和修复，告别膝盖疼痛，恢复运动自由。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💆</div>
+                    <h3>面部年轻化</h3>
+                    <p>干细胞+PRP自体血清联合注射，从真皮层激活胶原再生，实现面部紧致提升、淡化皱纹和改善肤质。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🫀</div>
+                    <h3>慢性病辅助治疗</h3>
+                    <p>针对糖尿病、肝脏疾病、心血管疾病等慢性病，通过干细胞修复受损组织，改善器官功能。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔬</div>
+                    <h3>日本精密体检</h3>
+                    <p>300+项深度体检，涵盖癌症早筛、心脑血管评估、基因检测等，精准掌握身体状况，早发现早治疗。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>医疗旅行全程服务</h3>
+                    <p>签证协助、机场接送、五星酒店、中文翻译、诊所陪同、术后跟踪，一站式尊享服务，全程无忧。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 为什么选择日本 -->
+    <section class="why-japan">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">为什么选择日本</span>
+                <h2>日本再生医疗，全球领先的选择</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-num">01</div>
+                    <h4>法律保障</h4>
+                    <p>日本是全球唯一为再生医疗立法的国家，2014年颁布《再生医疗安全确保法》，所有治疗均在法律框架内进行。</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-num">02</div>
+                    <h4>技术领先</h4>
+                    <p>日本诺贝尔奖得主山中伸弥教授发现iPS细胞，日本在干细胞研究领域处于世界绝对领先地位。</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-num">03</div>
+                    <h4>安全可靠</h4>
+                    <p>全程使用自体细胞，无免疫排斥反应。日本GMP标准细胞培养室，确保每一步都安全无菌。</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-num">04</div>
+                    <h4>服务极致</h4>
+                    <p>日本医疗以"Omotenashi"精神著称，细致入微的服务、一流的就医环境，让治疗成为一种享受。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 治疗流程 -->
+    <section id="process" class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">治疗流程</span>
+                <h2>6步完成你的日本干细胞之旅</h2>
+                <p>专业团队全程跟进，从咨询到术后，一站式无忧服务</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-num">01</div>
+                    <h4>在线咨询评估</h4>
+                    <p>添加专属顾问，提交健康信息，医生远程评估制定方案</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-num">02</div>
+                    <h4>签证与行程安排</h4>
+                    <p>协助办理日本医疗签证，定制机票酒店和行程规划</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-num">03</div>
+                    <h4>抵达日本体检</h4>
+                    <p>专车接机入住酒店，次日前往诊所进行全面精密体检</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-num">04</div>
+                    <h4>采集与培养</h4>
+                    <p>微创采集少量脂肪组织，送入GMP实验室培养干细胞(约3-4周)</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-num">05</div>
+                    <h4>干细胞回输</h4>
+                    <p>二次赴日，将培养好的干细胞通过静脉回输体内，过程约1小时</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-num">06</div>
+                    <h4>术后跟踪</h4>
+                    <p>回国后定期远程随访，跟踪治疗效果，提供持续健康管理</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户见证 -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">客户见证</span>
+                <h2>他们已经体验了干细胞的奇迹</h2>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"做完干细胞回输3个月后，精力恢复到了10年前的状态，皮肤明显紧致了，同事都问我是不是去做了什么手术。"</p>
+                    <div class="testi-author">
+                        <strong>王女士</strong><span>52岁 · 企业高管 · 全身抗衰</span>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <p class="testi-stars">⭐⭐⭐⭐⭐</p>
+                    <p>"膝盖疼了5年，在日本做了关节干细胞注射后，现在又能爬山打球了，简直不敢相信。"</p>
+                    <div class="testi-author">
+                        <strong>李先生</strong><span>61岁 · 退休教授 · 关节再生</span>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"整个流程非常专业顺畅，从国内咨询到日本治疗，全程有人安排，完全不用操心，服务超出预期。"</p>
+                    <div class="testi-author">
+                        <strong>张先生</strong><span>48岁 · 投资人 · 免疫+抗衰</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部CTA -->
+    <section id="contact" class="final-cta">
+        <div class="container">
+            <div class="final-cta-inner">
+                <div class="final-glow"></div>
+                <div class="final-content">
+                    <div class="final-badge">🔥 限时福利</div>
+                    <h2>立即预约，开启你的逆龄之旅</h2>
+                    <p>添加专属健康顾问，免费获取：<strong>日本干细胞抗衰方案评估 + 三大诊所对比报价 + 医疗签证指南</strong></p>
+                    <div class="final-buttons">
+                        <a href="https://work.weixin.qq.com/ca/cawcdeb10577209036" target="_blank" class="contact-btn wechat-btn">
+                            <span class="cb-icon">💬</span>
+                            <span class="cb-text">
+                                <span class="cb-label">点击添加微信</span>
+                                <span class="cb-desc">获取免费抗衰方案</span>
+                            </span>
+                        </a>
+                        <a href="https://wa.me/8617575011483" target="_blank" class="contact-btn whatsapp-btn">
+                            <span class="cb-icon">📲</span>
+                            <span class="cb-text">
+                                <span class="cb-label">点击添加 WhatsApp</span>
+                                <span class="cb-desc">海外用户专属通道</span>
+                            </span>
+                        </a>
+                        <a href="https://line.me/ti/p/H6tCtVGGSA" target="_blank" class="contact-btn line-btn">
+                            <span class="cb-icon">🟢</span>
+                            <span class="cb-text">
+                                <span class="cb-label">点击添加 LINE</span>
+                                <span class="cb-desc">日韩东南亚用户通道</span>
+                            </span>
+                        </a>
+                    </div>
+                    <p class="final-limit">⏰ 每月仅限30个名额，先到先得，立即锁定你的专属方案</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🧬</span>
+                <span class="logo-text">日本干细胞<span class="highlight">再生医疗</span></span>
+            </div>
+            <p class="footer-note">免责声明：本页面内容仅供健康知识参考，不构成医疗诊断建议。具体治疗方案请以医生面诊为准。</p>
+            <p class="footer-copy">© 2026 日本干细胞再生医疗. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                const t = document.querySelector(a.getAttribute('href'));
+                if (t) t.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+        // 导航栏滚动
+        window.addEventListener('scroll', () => {
+            const n = document.querySelector('.navbar');
+            n.style.padding = window.scrollY > 50 ? '8px 0' : '14px 0';
+            n.style.boxShadow = window.scrollY > 50 ? '0 4px 20px rgba(0,0,0,0.4)' : 'none';
+        });
+        // 移动菜单
+        function toggleMenu() {
+            document.getElementById('mobileNav').classList.toggle('open');
+        }
+    </script>
+</body>
+</html>
